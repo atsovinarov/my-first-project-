@@ -1,0 +1,17 @@
+# Claude Code локальные настройки с секретами
+.claude/settings.local.json
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Локальные временные файлы
+*.tmp
+*.log

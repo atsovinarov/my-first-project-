@@ -1,5 +1,6 @@
 # Claude Code локальные настройки с секретами
 .claude/settings.local.json
+.mcp.json
 
 # Node
 node_modules/
